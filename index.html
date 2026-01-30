@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkly</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="one.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="inlky">
+            <h3>Inkly</h3>
+
+            <div class="color-wrapper">
+            <button  id="plusBtn" onclick="toggleColors()"><img src="images/icons8-plus-500.png"></button>
+            <div id="colors" class="hidden">
+                <div class="color pink" data-color="#FDC8C2" onclick="openNote(this)"></div>
+                <div class="color soft-peach" data-color="#FDD6C1" onclick="openNote(this)"></div>
+                <div class="color peach" data-color="#FDBC96" onclick="openNote(this)"></div>
+                <div class="color lavande" data-color="#DAC2CF" onclick="openNote(this)"></div>
+                <div class="color powder-blue" data-color="#D6E8F2" onclick="openNote(this)"></div>
+              </div>
+             </div>
+        </div>
+
+        <div class="top-section">
+        <div class="search">
+            <img src="images/icons8-search-90.png" >
+            <input class="search-input" type="search" placeholder="Search"> 
+        </div>
+
+            <div class="notes-section">
+                <h2>Notes</h2>
+                <div id="notes-container"></div> 
+            </div>            
+        </div>
+    
+    </div>
+</body>
+</html>
